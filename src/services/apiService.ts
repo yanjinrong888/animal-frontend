@@ -1,8 +1,6 @@
 // API服务，实现加密请求和响应处理
 
 const API_BASE_URL = 'http://47.83.9.242/api';
-const ENCRYPTION_KEY = 'your-secret-key-here'; // 与后端一致
-
 // 加密函数
 const encrypt = (text: string): string => {
   // 这里使用简单的Base64编码作为示例，实际项目中应该使用更安全的加密算法
